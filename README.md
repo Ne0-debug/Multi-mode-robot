@@ -6,6 +6,21 @@ The robot uses a **2-motor differential drive** architecture with ultrasonic sen
 
 ---
 
+## Gallery
+
+<p align="center">
+  <img src="images/robot-side.jpg" alt="Three-quarter view of the multi-mode robot" width="100%">
+</p>
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="images/robot-front.jpg" alt="Front view with ultrasonic scanner, IR sensors and claw"><br><sub><b>Front view</b>: ultrasonic scanner, IR sensors and claw</sub></td>
+    <td width="50%" align="center"><img src="images/robot-closeup.jpg" alt="Close-up of the electronics and wiring"><br><sub><b>Close-up</b>: electronics and wiring</sub></td>
+  </tr>
+</table>
+
+---
+
 ## Features
 
 ### 1. Manual Mode (`M`)
